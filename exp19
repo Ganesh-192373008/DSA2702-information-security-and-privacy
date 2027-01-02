@@ -1,0 +1,13 @@
+import random
+password = "Ganesh123"
+user_password = input("Enter password: ")
+if user_password == password:
+    otp = random.randint(1000, 9999)
+    print("Your OTP is:", otp)
+    user_otp = int(input("Enter OTP: "))
+    if user_otp == otp:
+        print("Login Successful")
+    else:
+        print("Invalid OTP")
+else:
+    print("Incorrect Password")
