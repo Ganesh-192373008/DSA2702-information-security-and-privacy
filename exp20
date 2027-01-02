@@ -1,0 +1,9 @@
+role = input("Enter your role (admin/user): ")
+if role == "admin":
+    print("Access Granted")
+    print("You can add, delete and view data")
+elif role == "user":
+    print("Access Granted")
+    print("You can only view data")
+else:
+    print("Access Denied")
